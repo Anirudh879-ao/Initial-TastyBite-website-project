@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3090930;
+    color: #3d3636;
+    line-height: 1.6em;
+} 
+
+header{
+    background-color: #bca852f5;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.banner {
+    height: 350px;
+    background-image: url('banner.jpg');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: black; /* fills empty space */
+}
+
+
+.about-section h2 {
+    font-size: 24px;
+    color:#7de474;
+    margin-bottom: 20px;
+}
+
+.aboutcontent {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.menu-section {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f3090930;
+}
+.menu-section h2 {
+    font-size: 24px;
+    color:#7de474;
+    margin-bottom: 20px;
+}
+
+.menu-item {
+    display: inline-block;
+    width: 200px;
+    margin: 10px;
+    padding: 20px;
+    background-color: #bca852f5;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background:white;
+}
+
+.menu-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
